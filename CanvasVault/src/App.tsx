@@ -1,9 +1,10 @@
 import "./App.css";
+import Drawer from "./components/drawer";
 
 function App() {
   return (
     <>
-      <div></div>
+      <Drawer />
     </>
   );
 }
