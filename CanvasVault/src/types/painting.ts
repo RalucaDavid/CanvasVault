@@ -1,9 +1,9 @@
 export interface Painting {
-  objectID: number;
+  objectID: string;
   primaryImage: string;
   primaryImageSmall: string;
   title: string;
   artistDisplayName: string;
-  objectDate: number;
+  objectDate: string;
   objectURL: string;
 }
