@@ -1,11 +1,8 @@
 import useSWR from "swr";
 import fetcher from "../../utils/fetcher";
 import Painting from "./painting/painting";
-import { Button } from "@mui/material";
-import { HiArchiveBoxXMark } from "react-icons/hi2";
-import { IoHeart } from "react-icons/io5";
 import classes from "./painting-screen.module.css";
-import { Dictionary } from "../../dictionaries/en";
+import ActionButtons from "./action-buttons";
 
 const MET_API_ROOT = import.meta.env.VITE_MET_API_ROOT;
 
@@ -22,22 +19,7 @@ const PaintingScreen = () => {
   return (
     <div className={classes.wrapper}>
       <Painting {...data} />
-      <div className={classes.buttonsWrapper}>
-        <Button
-          variant="contained"
-          startIcon={<HiArchiveBoxXMark />}
-          className={classes.discardButton}
-        >
-          {Dictionary.discard}
-        </Button>
-        <Button
-          variant="contained"
-          startIcon={<IoHeart />}
-          className={classes.saveButton}
-        >
-          {Dictionary.save}
-        </Button>
-      </div>
+      <ActionButtons painting={data} />
     </div>
   );
 };

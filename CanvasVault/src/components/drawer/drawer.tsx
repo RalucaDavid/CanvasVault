@@ -3,6 +3,7 @@ import { FiArchive } from "react-icons/fi";
 import { useState } from "react";
 import { Dictionary } from "../../dictionaries/en";
 import classes from "./drawer.module.css";
+import PaintingsList from "./painting-list";
 
 const Drawer = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -31,6 +32,7 @@ const Drawer = () => {
         }}
       >
         <p className={classes.title}>{Dictionary.savedPaintings}</p>
+        <PaintingsList />
       </MuiDrawer>
     </>
   );
