@@ -18,12 +18,8 @@ const Painting = ({
     <div className={classes.paintingWrapper}>
       <img src={primaryImage} alt={title} className={classes.image} />
       <h2>{title}</h2>
-      <p>
-        {Dictionary.artist}: {artistDisplayName}
-      </p>
-      <p>
-        {Dictionary.date}: {objectDate}
-      </p>
+      <p>{artistDisplayName && `${Dictionary.artist}: ${artistDisplayName}`}</p>
+      <p>{objectDate && `${Dictionary.date}: ${objectDate}`}</p>
     </div>
   );
 };

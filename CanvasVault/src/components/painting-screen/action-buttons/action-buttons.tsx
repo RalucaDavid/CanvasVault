@@ -9,9 +9,10 @@ import type { Painting } from "../../../types/painting";
 
 interface ActionButtonsProps {
   painting: Painting;
+  onClick: () => void;
 }
 
-const ActionButtons = ({ painting }: ActionButtonsProps) => {
+const ActionButtons = ({ painting, onClick }: ActionButtonsProps) => {
   const { addPainting } = useContext(SavedPaintings);
 
   return (
@@ -20,6 +21,7 @@ const ActionButtons = ({ painting }: ActionButtonsProps) => {
         variant="contained"
         startIcon={<HiArchiveBoxXMark />}
         className={classes.discardButton}
+        onClick={onClick}
       >
         {Dictionary.discard}
       </Button>
@@ -27,7 +29,10 @@ const ActionButtons = ({ painting }: ActionButtonsProps) => {
         variant="contained"
         startIcon={<IoHeart />}
         className={classes.saveButton}
-        onClick={() => addPainting(painting)}
+        onClick={() => {
+          addPainting(painting);
+          onClick();
+        }}
       >
         {Dictionary.save}
       </Button>
