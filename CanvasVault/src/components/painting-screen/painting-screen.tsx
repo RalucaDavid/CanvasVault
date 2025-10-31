@@ -42,6 +42,7 @@ const PaintingScreen = () => {
   if (
     error ||
     !data ||
+    data.message === "Not a valid object" ||
     savedPaintings.some((p) => p.objectID === data.objectID)
   ) {
     loadRandomPainting();
