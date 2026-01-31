@@ -13,7 +13,7 @@
 
 ## 🚀 Tech Stack
 
-* **Frontend:** React.js, TypeScript, HTML, CSS, Vite
+* **Frontend:** React.js, TypeScript, Vite, SWR, HTML, CSS
 * **API:** [The Metropolitan Museum of Art Collection API](https://metmuseum.github.io)
 * **Deployment:** GitHub Pages
 
