@@ -5,16 +5,30 @@
     margin-bottom: 10px !important;
 }
 
+.buttonClose {
+    background-color: var(--falu-red) !important;
+    color: var(--secondary-color) !important;
+    text-transform: none !important;
+    width: 10px !important;
+    margin: 10px !important;
+}
+
 .drawerPaper {
   background-color:var(--background-color) !important;
   width: 350px; 
 }
 
 .title {
-    background-color: var(--primary-color);
     color: var(--secondary-color);
     margin: 0;
     font-size: 25px;
-    padding: 10px;
     text-align: center;
+    width: 100%;
+}
+
+.titleContainer {
+    background-color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    width: 100%;
 }

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Dictionary } from "../../dictionaries/en";
 import classes from "./drawer.module.css";
 import PaintingsList from "./painting-list";
+import { IoCloseSharp } from "react-icons/io5";
 
 const Drawer = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -31,7 +32,18 @@ const Drawer = () => {
           setIsOpen(false);
         }}
       >
-        <p className={classes.title}>{Dictionary.savedPaintings}</p>
+        <div className={classes.titleContainer}>
+          <p className={classes.title}>{Dictionary.savedPaintings}</p>
+          <Button
+            className={classes.buttonClose}
+            variant="contained"
+            onClick={() => {
+              setIsOpen(false);
+            }}
+          >
+            <IoCloseSharp />
+          </Button>
+        </div>
         <PaintingsList />
       </MuiDrawer>
     </>
