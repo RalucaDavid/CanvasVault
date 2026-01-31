@@ -1,4 +1,4 @@
-import React, { useContext, useState } from "react";
+import { useContext, useState } from "react";
 import useSWR from "swr";
 import fetcher from "../../utils/fetcher";
 import Painting from "./painting/painting";
