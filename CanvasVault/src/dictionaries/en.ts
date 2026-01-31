@@ -4,4 +4,5 @@ export const Dictionary = {
   discard: "Discard",
   artist: "Artist",
   date: "Date",
+  thereAreNoSavedPaintings: "There are no saved paintings.",
 };
